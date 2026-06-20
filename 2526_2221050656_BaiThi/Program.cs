@@ -1,5 +1,8 @@
+using Microsoft.EntityFrameworkCore;
+using _2526_2221050656_BaiThi.Data;
+
 var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddDbContext<ApplicationDbContext>(options => options.UseSqlite(builder.Configuration.GetConnectionString("MvcMovieContext") 
+builder.Services.AddDbContext<LeMinhQuanDb>(options => options.UseSqlite(builder.Configuration.GetConnectionString("MvcMovieContext") 
 ?? throw new InvalidOperationException("Connection string 'MvcMovieContext' not found.")));
 // Add services to the container.
 builder.Services.AddControllersWithViews();
